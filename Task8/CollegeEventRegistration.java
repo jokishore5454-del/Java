@@ -1,7 +1,7 @@
 
 import java.util.Scanner;
 
-
+public class CollegeEventRegistration {
 
     class Node {
         int registrationID;
@@ -12,7 +12,7 @@ import java.util.Scanner;
             next = null;
         }
     }
- class CollegeEventRegistration {
+
     Node head = null;
 
     void insertBeginning(int id) {
@@ -101,7 +101,7 @@ import java.util.Scanner;
 
         System.out.println("NULL");
     }
-public class College{
+
     public static void main(String[] args) {
 
         Scanner sc = new Scanner(System.in);
@@ -164,4 +164,3 @@ public class College{
         sc.close();
     }
 }
- }
