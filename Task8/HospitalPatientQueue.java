@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class HospitalPatientQueue {
+
 
     class Node {
         int patientID;
@@ -11,6 +11,7 @@ public class HospitalPatientQueue {
             next = null;
         }
     }
+class HospitalPatientQueue {
     Node head = null;
     void insertBeginning(int id) {
         Node newNode = new Node(id);
@@ -104,7 +105,7 @@ public class HospitalPatientQueue {
 
         System.out.println("NULL");
     }
-
+public class Hospital{
     public static void main(String[] args) {
 
         Scanner sc = new Scanner(System.in);
@@ -166,4 +167,5 @@ public class HospitalPatientQueue {
 
         sc.close();
     }
+}
 }
